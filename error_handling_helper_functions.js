@@ -21,7 +21,7 @@ first()
 
 // TODO: Create a collection of helper functions for string manipulation
 function greet(name) {
-  return "Hello " + name;
+  return "Hello " + name.split("");
 }
 console.log(greet("Nathan"));
 
